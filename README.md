@@ -50,3 +50,8 @@ Educational use only.
 **Author:** Mahmoud Hamed
 **LinkedIn:** [mahmoud-hamed22](https://www.linkedin.com/in/mahmoud-hamed22)
 **University:** Menoufia University - BSc Computers & Information (2027)
+
+## Project document
+
+- [Phishing project documentation (11 pages) on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7401637097348026368/)
+
